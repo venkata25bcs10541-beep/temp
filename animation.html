@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: black;
+            height: 1000px;
+            width: 1000px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .circle{
+            color: blue;
+            height: 100px;
+            width: 100px;
+            background-color: blue;
+            border-radius: 100%;
+            
+        }
+        .circle1{
+            height: 50px;
+            width: 50px;
+            background-color: white;
+            border-radius: 100%;
+            margin-left: 50px;
+            animation-name: circle-animations;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes circle-animations{
+            0%{
+                transform: rotate(0deg) translate(200px) rotate(0deg);
+                
+            }
+         
+         
+            100%{
+                transform: rotate(360deg) translate(200px) rotate(-360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="circle">
+<div class="circle1">
+
+</div>
+        </div>
+    </div>
+</body>
+</html>
